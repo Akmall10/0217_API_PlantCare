@@ -26,7 +26,7 @@ assert(schemaSql.includes('ON DELETE RESTRICT'), 'Relasi ON DELETE RESTRICT waji
 
 // 2. Verifikasi kelengkapan kunci di .env.example
 const envExample = fs.readFileSync(path.join(backendRoot, '.env.example'), 'utf8');
-for (const key of ['PORT', 'DATABASE_URL', 'JWT_SECRET', 'JWT_REFRESH_SECRET']) {
+for (const key of ['PORT', 'DATABASE_URL', 'DATABASE_SSL', 'JWT_SECRET', 'JWT_REFRESH_SECRET']) {
     assert(envExample.includes(`${key}=`), `Kunci ${key} tidak ditemukan di .env.example`);
 }
 

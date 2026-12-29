@@ -1,9 +1,15 @@
 const { Pool } = require('pg');
 require('dotenv').config();
 
+const dbSslEnv = (process.env.DATABASE_SSL || '').trim().toLowerCase();
+const useSsl =
+    dbSslEnv !== ''
+        ? dbSslEnv === 'true'
+        : process.env.NODE_ENV === 'production';
+
 const pool = new Pool({
     connectionString: process.env.DATABASE_URL,
-    ssl: process.env.NODE_ENV === 'production' ? { rejectUnauthorized: false } : false
+    ssl: useSsl ? { rejectUnauthorized: false } : false
 });
 
 pool.on('connect', () => {
