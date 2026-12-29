@@ -164,7 +164,7 @@ Tidak ada perubahan kode pada backend. Pengerjaan difokuskan pada aplikasi Andro
 
 - **Repositori backend mandiri:** folder `backend/` dipisahkan dari repositori aplikasi menjadi `0217_API_PlantCare` dengan seluruh riwayat commit tetap utuh.
 - **Konfigurasi SSL database cloud (`cc35005`):** SSL kini diatur lewat variabel `DATABASE_SSL`, sehingga PostgreSQL cloud (Supabase/Neon) dapat dipakai tanpa mengubah `NODE_ENV`. Bila tidak diisi, perilaku sebelumnya (SSL aktif saat `NODE_ENV=production`) tetap berlaku.
-- **Dokumentasi dan konfigurasi repositori (`809fb24`):** README disusun ulang berisi arsitektur, struktur direktori, skema basis data, panduan instalasi, dokumentasi endpoint, progres mingguan, dan status fitur. Berkas `.gitignore` memastikan `.env` dan `node_modules` tidak ikut ter-commit.
+- **Dokumentasi dan konfigurasi repositori (`809fb24`, `aa5db89`):** README disusun ulang berisi arsitektur, struktur direktori, skema basis data, panduan instalasi, dokumentasi endpoint, progres mingguan, dan status fitur. Berkas `.gitignore` memastikan `.env` dan `node_modules` tidak ikut ter-commit.
 
 ## Status Fitur Backend (SRS PlantCare v1.1)
 
